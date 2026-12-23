@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphones and Youth</title>
+    <link rel="stylesheet" href="public/css/screenStyle.css" media="screen">
+    <link rel="stylesheet" href="public/css/printStyle.css" media="print">
+</head>
+<body>
+<header>
+    <h1>Smartphones and Youth: Risks, Rules, and Healthy Hobbies</h1>
+</header>
+
+<nav class="side">
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="#welcome">Welcome!</a></li>
+        <li><a href="#articles/1">Articles</a></li>
+        <li><a href="#artInsert">Add article</a></li>
+        <li><a href="#opinions">Visitor opinions</a></li>
+        <li><a href="#addOpinion">Add your opinion</a></li>
+    </ul>
+    <div class="login">
+        <div id="signInButton"></div>
+        <div id="signedIn" class="hiddenElm">
+            Signed in as <strong id="userName"></strong>
+            <button type="button" id="signOutButton">Sign out</button>
+        </div>
+    </div>
+</nav>
+
+<nav class="side side-right">
+    <h2>Featured articles</h2>
+    <ul>
+        <li><a href="#article1">Smartphones are bad for children under 16</a></li>
+        <li><a href="#article2">How to defend our child</a></li>
+        <li><a href="#article3">Top alternatives to smartphones</a></li>
+    </ul>
+</nav>
+
+<main id="router-view">
+</main>
+
+<footer>
+    <h2>Author of the blog:</h2>
+    <div>
+        Name: Illia Mirkevych
+        <br>
+        Email:
+        <a href="mailto:illia.mirkevych@student.tuke.sk">illia.mirkevych@student.tuke.sk</a>
+    </div>
+</footer>
+
+
+
+<script id="template-welcome" type="text/template">
+    <article>
+        <div class="hero">
+            <div class="logo">
+                <svg width="200" height="240" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 14 10 L 186 10 Q 192 10 192 16 L 192 120 C 192 180 140 215 100 232 C 60 215 8 180 8 120 L 8 16 Q 8 10 14 10 Z" fill="#1e3a8a"></path>
+                    <rect x="58" y="40" width="84" height="140" rx="14" fill="#f8fafc"></rect>
+                    <rect x="64" y="46" width="72" height="128" rx="10"></rect>
+                    <rect x="90" y="50" width="20" height="5" rx="6" fill="#1e293b"></rect>
+                    <circle cx="100" cy="110" r="24" fill="#2dd4bf"></circle>
+                    <line x1="88" y1="112" x2="97" y2="121" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+                    <line x1="97" y1="121" x2="113" y2="103" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div>
+                <h2 class="logo">Protect. Educate. Inspire.</h2>
+                <p>Dedicated to safeguarding children in the digital era. Read our comprehensive articles on understanding smartphone risks, setting effective boundaries, and replacing screen time with hands-on activities like bouldering, coding, and team sports.</p>
+            </div>
+        </div>
+    </article>
+</script>
+
+<script id="template-article1" type="text/template">
+    <article>
+        <h2>Smartphones are bad for children under 16 years old</h2>
+        <section id="overview">
+            <h2>Overview</h2>
+            <picture>
+                <source media="(max-width: 600px)" srcset="fig/images_small.png">
+                <img src="fig/images.jpg" alt="Teenager holding a smartphone" class="article-image">
+            </picture>
+            <p>Smartphones can harm children under 16 by damaging mental health, disrupting sleep, and exposing them to unsafe content</p>
+            <p>Many experts, educators, and groups (such as Smartphone Free Childhood) support delaying smartphone and social media use until at least age 16 or high school.</p>
+        </section>
+
+        <section id="risks">
+            <h2>Key Risks for Children Under 16</h2>
+            <ul>
+                <li>Mental Health Issues: Studies link early smartphone access to higher rates of anxiety, depression, low self-worth, and self-harm.</li>
+                <li>Addictive Design: Apps use endless scrolling and alerts that trigger over 200 notifications a day, stealing focus from school and real life.</li>
+                <li>Sleep Disruption: Keeping phones near the bed ruins sleep patterns, which hurts physical growth and emotional control.</li>
+                <li>Harmful Content and Predators: Platforms and apps expose young users to cyberbullying, mature material, and online predators.</li>
+                <li>Less Real-World Play: Constant screen time reduces face-to-face social interaction and outdoor play, slowing social skill development</li>
+            </ul>
+        </section>
+
+        <section id="stages">
+            <h2>Stages of Smartphone Addiction in Children</h2>
+            <ol>
+                <li>Habit Formation: The child starts reaching for the phone out of boredom during short breaks.</li>
+                <li>Tolerance: The child needs more screen time to feel satisfied, ignoring toys and real-world games.</li>
+                <li>Dependency: Taking the phone away causes severe emotional reactions, tantrums, or aggressive behavior.</li>
+            </ol>
+        </section>
+
+        <div id="rating">
+            <table>
+                <caption><h3>Rating of countries where the most obsessive children</h3> </caption>
+                <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Country</th>
+                    <th>Percents of obsessive children</th>
+                    <th>Main reason of obsessive</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr>
+                    <td rowspan="2">Asia</td>
+                    <td>South Korea</td>
+                    <td>36%</td>
+                    <td>Online games and esport</td>
+                </tr>
+
+                <tr>
+                    <td>China</td>
+                    <td>33%</td>
+                    <td>Social media</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">Europe</td>
+                    <td>Great Britain</td>
+                    <td>25%</td>
+                    <td>Video platforms</td>
+                </tr>
+                <tr>
+                    <td>Germany</td>
+                    <td>18%</td>
+                    <td>Online games</td>
+                </tr>
+                </tbody>
+                <tfoot>
+                <tr>
+                    <td colspan="4">Note: The data is based on global research.</td>
+                </tr>
+                </tfoot>
+            </table>
+        </div>
+    </article>
+</script>
+
+<script id="template-article2" type="text/template">
+    <article>
+        <h2>How we can defend our child from obsessive on smartphones?</h2>
+        <div>
+            <p>Smartphone overuse is a growing problem, but parents can take simple steps to protect their children.</p>
+            <img src="fig/protect.jpg" alt="Children using smartphones" class="article-image">
+            <ol>
+                <li>Establish clear phone-free boundaries: Designate physical spaces and times where devices are strictly banned, such as family meals and bedrooms overnight. Keeping screens out of bedrooms protects vital sleep patterns required for brain development.</li>
+                <li>Model the behavior you want to see: Children mimic actions over words. Implement a family-wide digital media plan where adults also commit to dropping their phone usage during collective family times.</li>
+                <li>Use parental controls effectively: Implement software boundaries to monitor screen time limits, require approval for new apps, and block age-inappropriate content. However, treat these tools as a safety net, not a complete replacement for parenting.</li>
+            </ol>
+        </div>
+    </article>
+</script>
+
+<script id="template-article3" type="text/template">
+    <article>
+        <h2>Top alternatives to smartphones chosen by teenagers around the world</h2>
+        <div>
+            <p>Recently, BBC researchers conducted a global survey among teenagers  to discover their favorite offline activities. Based on their findings, we have compiled a top list of highly engaging hobbies that might help your child overcome smartphone addiction and replace screen time with healthy habits.</p>
+            <img src="fig/activity.jpg" alt="Wooden cubes spelling the word ACTIVITY" class="banner-image">
+            <ol>
+                <li><strong>Training at the Gym: </strong>Following a structured strength training routine provides a massive physical outlet and clear, measurable progress. Tracking weight and reps in a physical notebook gives teenagers a sense of personal achievement and discipline that completely crowds out the urge to mindlessly scroll.</li>
+                <li><strong>Football (Soccer): </strong>Joining a local football club or organizing pickup matches builds real-world camaraderie. Whether it's practicing footwork drills, analyzing professional match performances (like checking in on Arsenal or other Premier League teams), or just getting out on the pitch, team sports replace digital social validation with actual teamwork.</li>
+                <li><strong>Hardware Engineering and Coding: </strong>For a teen who naturally gravitates toward tech, assembling physical hardware bridges the gap between the digital and real world. Building projects with an Arduino Uno microcontroller—like wiring up I2C LCD displays, DHT sensors, or programming digital clocks via PlatformIO—offers deep, tactile problem-solving that a smartphone simply can't provide.</li>
+                <li><strong>Over-the-Board Chess or Checkers: </strong>Strategy games demand intense, unbroken focus. Playing chess and checkers over a physical board requires anticipating an opponent's moves and planning ahead. It’s a highly competitive activity that exercises the brain's logic centers without any screen glare.</li>
+                <li><strong>Indoor Bouldering and Rock Climbing: </strong>Bouldering is essentially physical puzzle-solving. It requires spatial awareness, grip strength, and strategy to figure out the correct path up a wall. It’s highly social, visually engaging, and physically exhausting in the best way possible.</li>
+            </ol>
+        </div>
+    </article>
+</script>
+
+<script id="template-articles" type="text/template">
+    <article>
+        <h2>Articles</h2>
+        {{#articles}}
+        <section class="article-item">
+            <h3><a href="{{detailLink}}">{{title}}</a></h3>
+            <p>by {{author}}</p>
+            <div id="content-{{id}}">{{{content}}}</div>
+        </section>
+        {{/articles}}
+        {{^articles}}<p>No articles yet.</p>{{/articles}}
+        <nav class="pager">
+            {{#prevPage}}
+            <a href="#articles/{{prevPage}}">&laquo; Previous</a>
+            {{/prevPage}}
+            <span>Page {{currPage}}{{#pageCount}} of {{pageCount}}{{/pageCount}}</span>
+            {{#nextPage}}
+            <a href="#articles/{{nextPage}}">Next &raquo;</a>
+            {{/nextPage}}
+        </nav>
+    </article>
+</script>
+
+<script id="template-article-detail" type="text/template">
+    <article>
+        <h2>{{title}}</h2>
+        <p>by {{author}}</p>
+        {{#imageLink}}<img src="{{imageLink}}" alt="Article figure" class="article-image">{{/imageLink}}
+        <div>{{{content}}}</div>
+        <p>Keywords: {{tags}}</p>
+        <p class="actions">
+            <a href="{{backLink}}">&laquo; Back</a>
+            <a href="{{editLink}}">Edit</a>
+            <a href="{{deleteLink}}">Delete</a>
+        </p>
+    </article>
+    <div id="comments"></div>
+</script>
+
+<script id="template-comments" type="text/template">
+    <section>
+        <h2>Comments</h2>
+        {{#comments}}
+        <div class="opinion">
+            <p><strong>{{author}}</strong> <i>{{date}}</i></p>
+            <p class="opinion-text">{{text}}</p>
+        </div>
+        {{/comments}}
+        {{^comments}}<p>No comments yet.</p>{{/comments}}
+        <p class="pager">
+            {{#prevLink}}<a href="{{prevLink}}">&laquo; Previous</a>{{/prevLink}}
+            <span>Page {{currPage}} of {{pageCount}}</span>
+            {{#nextLink}}<a href="{{nextLink}}">Next &raquo;</a>{{/nextLink}}
+        </p>
+        <button type="button" id="btAddComment">Add Comment</button>
+        <form id="commentForm" class="hiddenElm">
+            <p><label for="cmAuthor">Name</label><br>
+                <input type="text" id="cmAuthor" name="author" data-author></p>
+            <p><label for="cmText">Comment</label><br>
+                <textarea id="cmText" name="text" rows="4" required></textarea></p>
+            <button type="submit">Send</button>
+            <button type="button" id="btCancelComment">Cancel</button>
+        </form>
+    </section>
+</script>
+
+<script id="template-article-form" type="text/template">
+    <article>
+        <h2>{{formTitle}}</h2>
+        <form id="articleForm">
+            <p><label for="author">Author</label><br>
+                <input type="text" id="author" name="author" value="{{author}}" maxlength="100" data-author required></p>
+            <p><label for="title">Title</label><br>
+                <input type="text" id="title" name="title" value="{{title}}" maxlength="100" required></p>
+            <p><label for="imageLink">Image URL</label><br>
+                <input type="url" id="imageLink" name="imageLink" value="{{imageLink}}"></p>
+            <p><label for="content">Content(Text or HTML)</label><br>
+                <textarea id="content" name="content" rows="15" required>{{content}}</textarea></p>
+            <p><label for="tags">Keywords</label><br>
+                <input type="text" id="tags" name="tags" value="{{tags}}"></p>
+            <button type="submit">{{submitTitle}}</button>
+            <button type="reset">Reset</button>
+        </form>
+        <p class="actions"><a href="{{backLink}}">&laquo; Back</a></p>
+    </article>
+</script>
+
+<script id="template-articles-error" type="text/template">
+    <article>
+        <h2>Articles acquisition failed</h2>
+        <p>{{errMessage}}</p>
+    </article>
+</script>
+
+<script id="template-opinions" type="text/template">
+    <article>
+        <h2>Visitors' opinions</h2>
+        {{#.}}
+        <section class="opinion">
+            <h3>{{name}} <i>({{createdDate}})</i></h3>
+            <p class="opinion-text">{{comment}}</p>
+            {{#imageUrl}}<img src="{{imageUrl}}" alt="Image from visitor" class="opinion-image">{{/imageUrl}}
+            <details>
+                <summary>Details</summary>
+                <p>E-mail: {{email}}</p>
+                <p>Keywords: {{keywords}}</p>
+                <p>Limit smartphones until 16? {{agree}}</p>
+                <p>{{parentMessage}}</p>
+            </details>
+        </section>
+        {{/.}}
+        {{^.}}
+        <section>
+            <p>Sorry, no opinions found.</p>
+        </section>
+        {{/.}}
+    </article>
+</script>
+
+<script id="template-addOpinion" type="text/template">
+    <article>
+        <h2>Leave your opinion</h2>
+        <form id="opnFrm">
+            <p>
+                <label for="nameElm">Name <span class="req">*</span></label><br>
+                <input type="text" id="nameElm" name="name" data-author required>
+            </p>
+            <p>
+                <label for="emailElm">E-mail <span class="req">*</span></label><br>
+                <input type="email" id="emailElm" name="email" data-email required>
+            </p>
+            <p>
+                <label for="imageElm">Image URL</label><br>
+                <input type="url" id="imageElm" name="image">
+            </p>
+            <p>
+                <label for="keywordsElm">Keywords</label><br>
+                <input type="text" id="keywordsElm" name="keywords" list="keywordsList">
+                <datalist id="keywordsList">
+                    <option value="smartphone"></option>
+                    <option value="addiction"></option>
+                    <option value="screen time"></option>
+                    <option value="parental control"></option>
+                    <option value="sleep"></option>
+                    <option value="hobbies"></option>
+                </datalist>
+            </p>
+            <fieldset>
+                <legend>Should smartphones be limited until 16?</legend>
+                <input type="radio" id="agreeYes" name="agree" value="Yes" checked>
+                <label for="agreeYes">Yes</label>
+                <input type="radio" id="agreeNo" name="agree" value="No">
+                <label for="agreeNo">No</label>
+                <input type="radio" id="agreeMaybe" name="agree" value="Not sure">
+                <label for="agreeMaybe">Not sure</label>
+            </fieldset>
+            <p>
+                <input type="checkbox" id="parentElm" name="parent">
+                <label for="parentElm">I am a parent</label>
+            </p>
+            <p>
+                <label for="opnElm">Your opinion <span class="req">*</span></label><br>
+                <textarea id="opnElm" name="comment" rows="5" required></textarea>
+            </p>
+            <button type="submit">Send</button>
+            <button type="reset">Reset</button>
+        </form>
+    </article>
+</script>
+
+
+<script src="https://accounts.google.com/gsi/client" async></script>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>
