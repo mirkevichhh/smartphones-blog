@@ -1,0 +1,33 @@
+body {
+    background: white;
+    color: black;
+}
+
+nav, footer {
+    display: none;
+}
+
+h1, h2, h3, p, li {
+    font-family: Georgia, "Times New Roman", serif;
+    color: black;
+}
+
+a {
+    color: black;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 0.5rem;
+}
